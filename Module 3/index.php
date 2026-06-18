@@ -18,6 +18,12 @@
 ?>
 <br>
 <?php
+    function nl($i){
+        for ($x = 0; $x < $i; $x++) {
+            echo "<br>";
+        }
+    }
+
     $age = 15;
     switch ($age) {
         case($age >= 0 && $age < 18):
@@ -63,4 +69,20 @@
     for($i=0;$i<$nr_elem;$i++) {
         echo $cars[$i]."<br>";
     }
+    nl(1);
+    $tutArray = ["Apple", "Map"];
+    echo count($tutArray);
+    nl(1);
+    foreach($tutArray as $fruit) {
+        echo $fruit;
+        nl(1);
+    }
+    nl(1);
+
+    $regions = ["Prishtina", "Peja", "Mitrovica", "Gjakova", "Ferizaj", "Prizren", "Gjilan"];
+    foreach ($regions as $region) {
+        echo $region;
+        nl(1);
+    }
+
 ?>
